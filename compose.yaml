@@ -1,0 +1,23 @@
+services:
+  unical:
+    build: .
+    init: true
+    # Hanya bisa dibuka dari komputer ini. Baca docs/KEAMANAN.md sebelum membukanya ke jaringan.
+    ports: ["127.0.0.1:${PORT:-8000}:8000"]
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      SESSION_HOURS: ${SESSION_HOURS:-12}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      ALLOW_REGISTRATION: ${ALLOW_REGISTRATION:-true}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+      TRUSTED_PROXIES: ${TRUSTED_PROXIES:-}
+    volumes: ["data:/data"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    pids_limit: 128
+    restart: unless-stopped
+
+volumes:
+  data:

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="UNICAL ASSOCIATES">
+  <rect width="48" height="48" rx="6" fill="#312e81"/>
+  <path d="M10 13c5-2 10-1 14 2v22c-4-3-9-4-14-2z" fill="#fffdf7"/>
+  <path d="M38 13c-5-2-10-1-14 2v22c4-3 9-4 14-2z" fill="#c7d2fe"/>
+  <path d="M13.5 19c2.5-.6 5-.3 7.5 1M13.5 24c2.5-.6 5-.3 7.5 1M34.5 19c-2.5-.6-5-.3-7.5 1M34.5 24c-2.5-.6-5-.3-7.5 1" fill="none" stroke="#312e81" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

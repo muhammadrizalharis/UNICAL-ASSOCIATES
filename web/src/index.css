@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+
+/* Kertas dan tinta: latar gading, tinta nila, dan huruf berkait untuk judul. */
+@theme {
+  --color-ink: #faf8f2;
+  --color-panel: #ffffff;
+  --color-raised: #eeedf8;
+  --color-line: #d9d5c7;
+  --color-text: #1f1d2b;
+  --color-muted: #5d5a6b;
+  --color-brand: #3730a3;
+  --color-on-brand: #ffffff;
+  --color-danger: #b42318;
+  --color-good: #146c43;
+  --font-serif: ui-serif, Charter, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    @apply bg-ink text-text antialiased;
+  }
+
+  a {
+    @apply text-brand;
+  }
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-brand;
+}
+
+dialog::backdrop {
+  background: rgb(31 29 43 / 0.5);
+}

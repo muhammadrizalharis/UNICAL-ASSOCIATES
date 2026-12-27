@@ -1,0 +1,28 @@
+name: Laporkan masalah
+description: Ada yang tidak berjalan semestinya
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Menemukan celah keamanan? Jangan ditulis di sini. Ikuti petunjuk di SECURITY.md.
+  - type: textarea
+    id: kejadian
+    attributes:
+      label: Apa yang terjadi?
+      description: Sertakan pesan kesalahannya bila ada. Hapus dulu kata sandi, token, nama peninjau, atau isi naskah yang belum terbit.
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Bagaimana mengulanginya?
+      placeholder: |
+        1. Buka naskah ...
+        2. Tekan tombol ...
+    validations:
+      required: true
+  - type: input
+    id: lingkungan
+    attributes:
+      label: Dijalankan di mana?
+      placeholder: Docker di Ubuntu 24.04, peramban Firefox
